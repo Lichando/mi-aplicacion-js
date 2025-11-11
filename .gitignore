@@ -1,0 +1,9 @@
+#Archivo de configuacion local
+
+php/configuacion.php
+sql/database.php
+
+
+#Archivos IDE
+
+.vscode/
